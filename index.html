@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Core GYM &amp; Fitness Club | Khandupara, Dongargarh</title>
+<meta name="description" content="The Core GYM &amp; Fitness Club in Khandupara, Dongargarh. Rated 4.8 on Google. Build discipline, strength and progress. Call 079999 95634.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script>
+tailwind.config={theme:{extend:{colors:{ink:'#0B0B0B',char:'#171717',lime:'#C6FF00',mute:'#A3A3A3'},fontFamily:{display:['"Bebas Neue"','Impact','sans-serif'],body:['Inter','system-ui','sans-serif']}}}}
+</script>
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{background:#0B0B0B;color:#fff;font-family:Inter,system-ui,sans-serif}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s ease;transition-delay:var(--d,0s)}
+.rv.in{opacity:1;transform:none}
+.hero-bg{background:radial-gradient(60% 50% at 75% 35%,rgba(198,255,0,.18),transparent 70%),linear-gradient(180deg,#0B0B0B,#171717);animation:zoom 18s ease-in-out infinite alternate}
+@keyframes zoom{to{transform:scale(1.08)}}
+@keyframes pulse{50%{opacity:.4}}
+.dot{animation:pulse 2s infinite}
+.stripes{background:repeating-linear-gradient(135deg,transparent 0 18px,rgba(255,255,255,.035) 18px 20px)}
+.card{transition:transform .35s,border-color .35s,background .35s}
+.card:hover{transform:translateY(-6px);border-color:#C6FF00;background:#1c1c1c}
+.btn{transition:transform .25s,background .25s,color .25s}
+.btn:hover{transform:translateY(-2px)}
+.load{animation:fade .9s ease both}
+@keyframes fade{from{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body class="load antialiased">
+
+<!-- ===== EDIT HERE: business details ===== -->
+<script>
+const BIZ={phoneDisplay:"079999 95634",tel:"+917999995634",wa:"917999995634",
+address:"Mahaveer Para, Axis Bank, Mahaveer Temple, Khandupara, Dongargarh, Chhattisgarh 491445, India",instagram:""};
+</script>
+
+<!-- NAV -->
+<header id="nav" class="fixed top-0 inset-x-0 z-50 transition-all duration-300" style="padding-top:env(safe-area-inset-top,0px)">
+ <nav class="max-w-7xl mx-auto px-5 h-[72px] flex items-center justify-between" aria-label="Main">
+  <a href="#home" class="font-display text-3xl tracking-widest">THE <span class="text-lime">CORE</span></a>
+  <ul class="hidden lg:flex gap-8 text-sm text-white/80">
+   <li><a class="hover:text-lime" href="#home">Home</a></li><li><a class="hover:text-lime" href="#about">About</a></li>
+   <li><a class="hover:text-lime" href="#facilities">Facilities</a></li><li><a class="hover:text-lime" href="#why">Why Choose Us</a></li>
+   <li><a class="hover:text-lime" href="#reviews">Reviews</a></li><li><a class="hover:text-lime" href="#contact">Contact</a></li>
+  </ul>
+  <div class="flex items-center gap-3">
+   <a href="#contact" class="btn bg-lime text-ink font-semibold text-sm px-5 py-2.5 hover:bg-white">JOIN NOW</a>
+   <button id="burger" class="lg:hidden p-2" aria-label="Open menu" aria-expanded="false">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+  </div>
+ </nav>
+ <div id="menu" class="lg:hidden bg-ink/95 overflow-hidden transition-all duration-300 max-h-0">
+  <ul class="px-5 pb-5 space-y-1 font-display text-3xl tracking-wider">
+   <li><a class="block py-2" href="#home">Home</a></li><li><a class="block py-2" href="#about">About</a></li>
+   <li><a class="block py-2" href="#facilities">Facilities</a></li><li><a class="block py-2" href="#why">Why Choose Us</a></li>
+   <li><a class="block py-2" href="#reviews">Reviews</a></li><li><a class="block py-2" href="#contact">Contact</a></li>
+  </ul>
+ </div>
+</header>
+
+<main>
+<!-- HERO -->
+<section id="home" class="relative min-h-screen flex items-center overflow-hidden">
+ <div class="hero-bg absolute inset-0"></div><div class="stripes absolute inset-0"></div>
+ <!-- Barbell illustration (replace with a real gym photo when available) -->
+ <svg class="absolute right-[-10%] lg:right-[4%] top-1/2 -translate-y-1/2 w-[620px] max-w-none opacity-25 lg:opacity-60" viewBox="0 0 600 200" fill="none" aria-hidden="true">
+  <rect x="40" y="70" width="28" height="60" fill="#C6FF00"/><rect x="76" y="40" width="30" height="120" fill="#fff" opacity=".9"/><rect x="114" y="55" width="22" height="90" fill="#C6FF00"/>
+  <rect x="136" y="96" width="328" height="8" fill="#A3A3A3"/>
+  <rect x="464" y="55" width="22" height="90" fill="#C6FF00"/><rect x="494" y="40" width="30" height="120" fill="#fff" opacity=".9"/><rect x="532" y="70" width="28" height="60" fill="#C6FF00"/>
+ </svg>
+ <div class="absolute inset-0 bg-gradient-to-t from-ink via-ink/30 to-transparent"></div>
+ <div class="relative max-w-7xl mx-auto px-5 pt-28 pb-20">
+  <div class="inline-flex items-center gap-2 border border-white/15 px-4 py-2 text-sm mb-8 rv">
+   <span class="dot w-2 h-2 rounded-full bg-lime"></span><span class="text-lime">4.8 ★</span><span class="text-mute">(39 Reviews on Google)</span>
+  </div>
+  <h1 class="font-display leading-[.9] text-[22vw] sm:text-[15vw] lg:text-[9.5rem] rv" style="--d:.1s">BUILD YOUR<br><span class="text-lime">STRONGEST</span> SELF.</h1>
+  <p class="mt-8 max-w-xl text-lg text-white/75 rv" style="--d:.2s">Push your limits. Build discipline. Transform your lifestyle. Your fitness journey starts at The Core GYM &amp; Fitness Club.</p>
+  <div class="mt-10 flex flex-wrap gap-4 rv" style="--d:.3s">
+   <a href="#contact" class="btn bg-lime text-ink font-semibold px-8 py-4 hover:bg-white">JOIN THE MOVEMENT</a>
+   <a href="#facilities" class="btn border border-white/40 px-8 py-4 hover:border-lime hover:text-lime">EXPLORE THE GYM</a>
+  </div>
+ </div>
+</section>
+
+<!-- STATS -->
+<section class="bg-lime text-ink">
+ <div class="max-w-7xl mx-auto px-5 py-10 grid grid-cols-2 lg:grid-cols-4 gap-8 text-center">
+  <div><div class="font-display text-6xl"><span data-count="4.8" data-dec="1">0</span>/5</div><div class="text-sm font-semibold uppercase tracking-wider">Google Rating</div></div>
+  <div><div class="font-display text-6xl"><span data-count="39">0</span></div><div class="text-sm font-semibold uppercase tracking-wider">Customer Reviews</div></div>
+  <div><div class="font-display text-6xl"><span data-count="100">0</span>%</div><div class="text-sm font-semibold uppercase tracking-wider">Commitment to Fitness</div></div>
+  <div><div class="font-display text-6xl">1</div><div class="text-sm font-semibold uppercase tracking-wider">Goal: Your Transformation</div></div>
+ </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="py-24 lg:py-32">
+ <div class="max-w-7xl mx-auto px-5 grid lg:grid-cols-2 gap-14 items-center">
+  <div class="rv relative aspect-[4/5] bg-char overflow-hidden">
+   <div class="stripes absolute inset-0"></div>
+   <svg class="absolute inset-0 w-full h-full" viewBox="0 0 400 500" aria-hidden="true"><circle cx="200" cy="250" r="140" fill="none" stroke="#C6FF00" stroke-width="2" opacity=".5"/><circle cx="200" cy="250" r="90" fill="none" stroke="#fff" stroke-width="1" opacity=".25"/><text x="200" y="285" text-anchor="middle" font-family="Bebas Neue,Impact" font-size="110" fill="#C6FF00">CORE</text></svg>
+   <span class="absolute bottom-4 left-4 text-xs text-mute">Photo placeholder — add a gym image here</span>
+   <div class="absolute -bottom-0 right-0 w-24 h-24 border-r-4 border-b-4 border-lime"></div>
+  </div>
+  <div>
+   <p class="text-lime text-sm tracking-[.3em] uppercase mb-4 rv">About Us</p>
+   <h2 class="font-display text-6xl lg:text-8xl leading-[.95] rv" style="--d:.1s">MORE THAN A GYM.<br>A MINDSET.</h2>
+   <p class="mt-6 text-mute text-lg rv" style="--d:.2s">Real fitness isn't built in a single session. It's built by showing up, staying consistent and pushing a little further each day.</p>
+   <p class="mt-4 text-mute text-lg rv" style="--d:.25s">The Core GYM &amp; Fitness Club in Khandupara, Dongargarh is a place to train with focus, build strength and grow into the best version of yourself.</p>
+   <a href="#contact" class="btn inline-block mt-8 bg-lime text-ink font-semibold px-8 py-4 hover:bg-white rv" style="--d:.3s">JOIN NOW</a>
+  </div>
+ </div>
+</section>
+
+<!-- FACILITIES -->
+<section id="facilities" class="py-24 lg:py-32 bg-char">
+ <div class="max-w-7xl mx-auto px-5">
+  <p class="text-lime text-sm tracking-[.3em] uppercase mb-4 rv">Facilities &amp; Training</p>
+  <h2 class="font-display text-6xl lg:text-8xl leading-[.95] rv" style="--d:.1s">BUILT FOR YOUR POTENTIAL.</h2>
+  <!-- EDIT: services list is in the FAC array in the script below -->
+  <div id="fac" class="mt-14 grid sm:grid-cols-2 lg:grid-cols-5 gap-px bg-white/10 border border-white/10"></div>
+  <p class="mt-4 text-xs text-mute">Call or WhatsApp us to ask about class timings and how to join.</p>
+ </div>
+</section>
+
+<!-- WHY -->
+<section id="why" class="py-24 lg:py-32">
+ <div class="max-w-7xl mx-auto px-5">
+  <p class="text-lime text-sm tracking-[.3em] uppercase mb-4 rv">Why Choose The Core</p>
+  <h2 class="font-display text-6xl lg:text-8xl leading-[.95] rv" style="--d:.1s">YOUR GOALS. OUR FOCUS.</h2>
+  <div id="why-grid" class="mt-14 grid sm:grid-cols-2 lg:grid-cols-4 gap-5"></div>
+ </div>
+</section>
+
+<!-- BANNER -->
+<section class="relative py-32 lg:py-44 overflow-hidden bg-char text-center">
+ <div class="stripes absolute inset-0"></div>
+ <div class="absolute inset-0" style="background:radial-gradient(50% 60% at 50% 50%,rgba(198,255,0,.16),transparent 70%)"></div>
+ <div class="relative px-5">
+  <h2 class="font-display text-6xl sm:text-8xl lg:text-9xl leading-[.9] rv">NO EXCUSES.<br><span class="text-lime">JUST PROGRESS.</span></h2>
+  <p class="mt-6 text-lg text-white/75 rv" style="--d:.1s">Every rep counts. Every day matters.</p>
+  <a href="#contact" class="btn inline-block mt-10 bg-lime text-ink font-semibold px-10 py-4 hover:bg-white rv" style="--d:.2s">START YOUR JOURNEY</a>
+ </div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews" class="py-24 lg:py-32">
+ <div class="max-w-7xl mx-auto px-5">
+  <p class="text-lime text-sm tracking-[.3em] uppercase mb-4 rv">Reviews</p>
+  <h2 class="font-display text-6xl lg:text-8xl leading-[.95] rv" style="--d:.1s">REAL TRUST. REAL IMPACT.</h2>
+  <div class="mt-14 grid lg:grid-cols-3 gap-5">
+   <div class="bg-char border border-white/10 p-8 rv">
+    <div class="font-display text-8xl text-lime leading-none">4.8<span class="text-3xl text-white"> / 5.0</span></div>
+    <div class="mt-3 text-lime text-2xl" aria-label="4.8 out of 5 stars">★★★★★</div>
+    <p class="mt-2 text-mute">39 Google Reviews</p>
+   </div>
+   <!-- EDIT: paste genuine customer reviews here -->
+   <div class="lg:col-span-2 border border-dashed border-white/20 p-8 flex items-center rv" style="--d:.1s">
+    <p class="text-mute text-lg">Customer reviews will appear here. Add authentic testimonials from your Google reviews, with each customer's permission.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="py-24 lg:py-32 bg-char">
+ <div class="max-w-7xl mx-auto px-5">
+  <p class="text-lime text-sm tracking-[.3em] uppercase mb-4 rv">Contact &amp; Location</p>
+  <h2 class="font-display text-6xl lg:text-8xl leading-[.95] rv" style="--d:.1s">LET'S GET YOU STARTED.</h2>
+  <div class="mt-14 grid lg:grid-cols-2 gap-5">
+   <div class="bg-ink border border-white/10 p-8 rv">
+    <h3 class="font-display text-3xl tracking-wide">THE CORE GYM &amp; FITNESS CLUB</h3>
+    <p class="mt-6 text-mute text-sm uppercase tracking-wider">Phone</p>
+    <a id="c-phone" class="text-2xl font-semibold hover:text-lime" href="#"></a>
+    <p class="mt-6 text-mute text-sm uppercase tracking-wider">Address</p>
+    <p id="c-addr" class="text-lg"></p>
+   </div>
+   <div class="bg-ink border border-white/10 p-8 flex flex-col justify-center gap-4 rv" style="--d:.1s">
+    <a id="b-call" class="btn bg-lime text-ink font-semibold text-center px-8 py-4 hover:bg-white" href="#">CALL NOW</a>
+    <a id="b-wa" class="btn border border-lime text-lime text-center px-8 py-4 hover:bg-lime hover:text-ink" target="_blank" rel="noopener" href="#">WHATSAPP ENQUIRY</a>
+    <a id="b-map" class="btn border border-white/30 text-center px-8 py-4 hover:border-lime hover:text-lime" target="_blank" rel="noopener" href="#">GET DIRECTIONS</a>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+
+<!-- FOOTER -->
+<footer class="border-t border-white/10 py-14">
+ <div class="max-w-7xl mx-auto px-5 grid md:grid-cols-3 gap-10">
+  <div><div class="font-display text-3xl tracking-widest">THE <span class="text-lime">CORE</span></div><p class="mt-2 text-mute text-sm">GYM &amp; FITNESS CLUB</p></div>
+  <ul class="text-sm text-mute space-y-2"><li><a class="hover:text-lime" href="#about">About</a></li><li><a class="hover:text-lime" href="#facilities">Facilities</a></li><li><a class="hover:text-lime" href="#why">Why Choose Us</a></li><li><a class="hover:text-lime" href="#reviews">Reviews</a></li><li><a class="hover:text-lime" href="#contact">Contact</a></li></ul>
+  <div class="text-sm text-mute space-y-2"><a id="f-phone" class="block hover:text-lime" href="#"></a><p id="f-addr"></p>
+   <a id="f-ig" class="inline-flex items-center gap-2 hover:text-lime" href="#" aria-label="Instagram (link to be added)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>Instagram</a></div>
+ </div>
+ <div class="max-w-7xl mx-auto px-5 mt-10 flex justify-between items-center text-xs text-mute">
+  <p>© <span id="yr"></span> The Core GYM &amp; Fitness Club. All rights reserved.</p>
+  <a href="#home" class="btn border border-white/20 px-4 py-2 hover:border-lime hover:text-lime" aria-label="Back to top">↑ TOP</a>
+ </div>
+</footer>
+
+<script>
+const $=s=>document.querySelector(s);
+const ICON=p=>`<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#C6FF00" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`;
+const FAC=[["HIIT Exercise Classes","High-intensity intervals to burn more in less time.","<path d='M13 2L4 14h7l-1 8 9-12h-7z'/>"],
+["Aerobics","Energetic cardio sessions to build stamina.","<path d='M3 12h4l3-7 4 14 3-7h4'/>"],
+["Kickboxing","Power, speed and conditioning in every round.","<circle cx='12' cy='12' r='9'/><circle cx='12' cy='12' r='4'/><path d='M12 12l5-5'/>"],
+["Crossfit","Functional, varied workouts that test your limits.","<path d='M6 7v10M18 7v10M3 10v4M21 10v4M6 12h12'/>"],
+["Zumba","Dance your way to fitness with high-energy music.","<circle cx='12' cy='5' r='2.5'/><path d='M12 8v6l-4 7M12 14l4 7M6 11l6-1 6 1'/>"],
+["Dance Fitness Classes","Fun, rhythm-led workouts for all fitness levels.","<path d='M9 18V5l11-2v13'/><circle cx='6' cy='18' r='3'/><circle cx='17' cy='16' r='3'/>"],
+["Personal Training","One-to-one guidance built around your goals.","<circle cx='12' cy='8' r='4'/><path d='M4 21c0-4 4-7 8-7s8 3 8 7'/>"],
+["Youth Sports","Build movement, confidence and healthy habits early.","<circle cx='12' cy='12' r='9'/><path d='M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18'/>"],
+["Yoga Classes","Flexibility, balance and a calmer mind.","<path d='M12 3v4M5 21c0-5 3-8 7-8s7 3 7 8M3 12c3 0 6 1 9 1s6-1 9-1'/>"],
+["Weight Training","Progressive loading for lasting strength.","<path d='M2 12h4M18 12h4M6 6v12M18 6v12M6 12h12'/>"],
+["Nutrition Consulting","Eating guidance to fuel your training and your goals.","<path d='M12 7c-2-3-7-2-7 3 0 5 4 10 7 10s7-5 7-10c0-5-5-6-7-3zM12 7c0-2 1-4 3-5'/>"],
+["Cycling","Build endurance and leg power, one ride at a time.","<circle cx='6' cy='16' r='4'/><circle cx='18' cy='16' r='4'/><path d='M6 16l4-8h5l3 8M10 8H8M12 12h6'/>"]];
+const WHY=[["DISCIPLINE","Build consistency and healthy habits.","<path d='M12 2l8 4v6c0 5-3.5 8-8 10-4.5-2-8-5-8-10V6z'/>"],
+["STRENGTH","Work towards becoming stronger.","<path d='M13 2L4 14h7l-1 8 9-12h-7z'/>"],
+["PROGRESS","Focus on continuous improvement.","<path d='M3 17l6-6 4 4 8-8M15 7h6v6'/>"],
+["COMMUNITY","Make fitness part of your lifestyle.","<circle cx='9' cy='8' r='3'/><circle cx='17' cy='9' r='2.5'/><path d='M3 20c0-3.5 3-6 6-6s6 2.5 6 6M15 14c3 0 6 2 6 5'/>"]];
+$('#fac').innerHTML=FAC.map((f,i)=>`<article class="card bg-char p-8 min-h-[220px] rv" style="--d:${i*.08}s">${ICON(f[2])}<h3 class="font-display text-3xl mt-5 tracking-wide">${f[0]}</h3><p class="mt-2 text-mute">${f[1]}</p></article>`).join('');
+$('#why-grid').innerHTML=WHY.map((f,i)=>`<article class="card bg-char border border-white/10 p-8 rv" style="--d:${i*.1}s"><div class="font-display text-5xl text-white/10">0${i+1}</div>${ICON(f[2])}<h3 class="font-display text-3xl mt-4 tracking-wide text-lime">${f[0]}</h3><p class="mt-2 text-mute">${f[1]}</p></article>`).join('');
+// contact wiring
+const tel='tel:'+BIZ.tel,wa='https://wa.me/'+BIZ.wa+'?text='+encodeURIComponent("Hi, I'd like to know more about joining The Core GYM & Fitness Club."),
+map='https://www.google.com/maps/dir/?api=1&destination='+encodeURIComponent(BIZ.address);
+['#c-phone','#f-phone'].forEach(s=>{$(s).href=tel;$(s).textContent=BIZ.phoneDisplay});
+$('#b-call').href=tel;$('#b-wa').href=wa;$('#b-map').href=map;
+$('#c-addr').textContent=BIZ.address;$('#f-addr').textContent=BIZ.address;$('#yr').textContent=new Date().getFullYear();
+if(BIZ.instagram){$('#f-ig').href=BIZ.instagram;$('#f-ig').target='_blank';$('#f-ig').rel='noopener'}
+// nav
+const nav=$('#nav'),menu=$('#menu'),burger=$('#burger');
+const onScroll=()=>nav.classList.toggle('bg-ink/90',scrollY>40)||nav.classList.toggle('backdrop-blur',scrollY>40);
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+burger.onclick=()=>{const o=menu.style.maxHeight&&menu.style.maxHeight!=='0px';menu.style.maxHeight=o?'0px':'520px';burger.setAttribute('aria-expanded',!o);nav.classList.add('bg-ink/90')};
+menu.querySelectorAll('a').forEach(a=>a.onclick=()=>{menu.style.maxHeight='0px';burger.setAttribute('aria-expanded',false)});
+// reveal + counters
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function count(el){const t=parseFloat(el.dataset.count),d=+el.dataset.dec||0;if(still){el.textContent=t.toFixed(d);return}
+ const s=performance.now();(function f(n){const p=Math.min((n-s)/1400,1);el.textContent=(t*(1-Math.pow(1-p,3))).toFixed(d);if(p<1)requestAnimationFrame(f)})(s)}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.rv').forEach(e=>io.observe(e));
+const io2=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){count(e.target);io2.unobserve(e.target)}}),{threshold:.6});
+document.querySelectorAll('[data-count]').forEach(e=>io2.observe(e));
+</script>
+</body>
+</html>
